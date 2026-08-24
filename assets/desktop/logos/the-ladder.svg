@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">The Ladder</title>
+  <desc id="desc">Three violet ascending steps and an amber dot.</desc>
+  <path d="M16 94h48l-4 14H12z" fill="#6C4DFF"/>
+  <path d="M35 66h48l-4 14H31z" fill="#6C4DFF"/>
+  <path d="M54 38h36l-4 14H50z" fill="#6C4DFF"/>
+  <circle cx="98" cy="25" r="11" fill="#FFB000"/>
+</svg>
