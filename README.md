@@ -1,136 +1,128 @@
-<!-- ══════════════  BANNER  (real sky from the portfolio hero)  ══════════════ -->
+<div align="center">
+<img align="top" src="./assets/desktop/readme-slices/menu.png" width="100%" alt="Jorge OS menu bar"><br><a href="https://github.com/jorgegarcelan/open2work"><img align="top" src="./assets/desktop/readme-slices/app-open2work.png" width="17.087912%" alt="Open2Work"></a><a href="https://github.com/jorgegarcelan/maia-uc3m-wiki"><img align="top" src="./assets/desktop/readme-slices/app-maia.png" width="16.428571%" alt="MAIA Wiki"></a><a href="https://www.uniwordstudents.com/es"><img align="top" src="./assets/desktop/readme-slices/app-uniwords.png" width="16.483516%" alt="Uniwords"></a><a href="https://thecorporatelayer.substack.com/p/go-karting"><img align="top" src="./assets/desktop/readme-slices/app-racing.png" width="16.483516%" alt="Racing by data"></a><a href="https://github.com/jorgegarcelan/bloop"><img align="top" src="./assets/desktop/readme-slices/app-bloop.png" width="16.483516%" alt="Bloop"></a><a href="https://github.com/jorgegarcelan/US-Elections"><img align="top" src="./assets/desktop/readme-slices/app-elections.png" width="17.032967%" alt="Elecciones EEUU"></a><br><a href="https://thecorporatelayer.substack.com/"><img align="top" src="./assets/desktop/readme-slices/folder-writing.png" width="12.362637%" alt="Writing"></a><a href="https://jorgegarcelan.com#talks"><img align="top" src="./assets/desktop/readme-slices/folder-talks.png" width="12.362637%" alt="Talks"></a><a href="https://jorgegarcelan.com"><img align="top" src="./assets/desktop/readme-slices/about-top.png" width="49.450549%" alt="About Jorge Garcelán"></a><a href="https://www.uniwordstudents.com/es"><img align="top" src="./assets/desktop/readme-slices/widget-top.png" width="25.824176%" alt="Currently building Uniwords"></a><br><a href="#research"><img align="top" src="./assets/desktop/readme-slices/folder-papers.png" width="12.362637%" alt="Papers"></a><a href="https://jorgegarcelan.com#content"><img align="top" src="./assets/desktop/readme-slices/folder-content.png" width="12.362637%" alt="Content"></a><a href="https://jorgegarcelan.com"><img align="top" src="./assets/desktop/readme-slices/about-lower-left.png" width="13.736264%" alt="Portfolio"></a><a href="https://jorgegarcelan.com"><img align="top" src="./assets/desktop/readme-slices/about-portfolio.png" width="8.571429%" alt="Open portfolio"></a><a href="./assets/Jorge-Garcelan-CV.pdf"><img align="top" src="./assets/desktop/readme-slices/about-cv.png" width="9.010989%" alt="Download CV"></a><a href="https://jorgegarcelan.com"><img align="top" src="./assets/desktop/readme-slices/about-lower-right.png" width="18.131868%" alt="About Jorge Garcelán"></a><a href="https://www.uniwordstudents.com/es"><img align="top" src="./assets/desktop/readme-slices/widget-bottom.png" width="25.824176%" alt="Open Uniwords"></a><br><img align="top" src="./assets/desktop/readme-slices/dock-left.png" width="28.571429%" alt=""><a href="https://jorgegarcelan.com"><img align="top" src="./assets/desktop/readme-slices/dock-portfolio.png" width="8.626374%" alt="Portfolio"></a><a href="https://github.com/jorgegarcelan"><img align="top" src="./assets/desktop/readme-slices/dock-github.png" width="8.626374%" alt="GitHub"></a><a href="./assets/Jorge-Garcelan-CV.pdf"><img align="top" src="./assets/desktop/readme-slices/dock-cv.png" width="8.571429%" alt="CV"></a><a href="https://www.linkedin.com/in/jgarcelan/"><img align="top" src="./assets/desktop/readme-slices/dock-linkedin.png" width="8.626374%" alt="LinkedIn"></a><a href="mailto:jorgegarcelan@gmail.com"><img align="top" src="./assets/desktop/readme-slices/dock-email.png" width="8.681319%" alt="Email"></a><img align="top" src="./assets/desktop/readme-slices/dock-right.png" width="28.296703%" alt="">
+</div>
+
+<p align="center"><sub>click an app to explore · folders and dock work too</sub></p>
+
 <p align="center">
-  <img src="assets/banner.png" alt="Jorge Garcelán — solutions architect & builder" width="100%" />
+  <b>AI Engineer · researcher · product builder</b>
+  <br>
+  always curious · usually building something
 </p>
 
-<!-- ══════════════  ROTATING TAGLINE  ══════════════ -->
 <p align="center">
-  <a href="https://github.com/jorgegarcelan">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&pause=1200&color=1F7FF5&center=true&vCenter=true&width=620&lines=Solutions+Architect+%26+Builder;AI+Researcher+%40+UC3M;Co-founder+of+Uniwords;Turning+research+into+AI+people+trust" alt="Typing SVG" />
+  <a href="https://jorgegarcelan.com"><b>portfolio</b></a> ·
+  <a href="./assets/Jorge-Garcelan-CV.pdf">CV</a> ·
+  <a href="https://www.linkedin.com/in/jgarcelan/">linkedin</a> ·
+  <a href="https://thecorporatelayer.substack.com/">writing</a> ·
+  <a href="mailto:jorgegarcelan@gmail.com">email</a>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="./assets/section-banners/currently.png" width="100%" alt="currently">
+</p>
+
+- Building **[Uniwords](https://www.uniwordstudents.com/es)**: student mobility, made social.
+- Researching applied, responsible AI at **Universidad Carlos III de Madrid**.
+- Writing **[The Corporate Layer](https://thecorporatelayer.substack.com/)** about AI, data, design and the things I learn while building.
+
+<p align="center">
+  <a href="https://thecorporatelayer.substack.com/">
+    <img src="./assets/section-banners/i-write-too.png" width="100%" alt="i write too">
   </a>
 </p>
 
-<!-- ══════════════  QUICK LINKS  ══════════════ -->
 <p align="center">
-  <a href="https://jorgegarcelan.com"><img src="https://img.shields.io/badge/Portfolio-1F7FF5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/jgarcelan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://thecorporatelayer.substack.com/"><img src="https://img.shields.io/badge/The%20Corporate%20Layer-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" /></a>
-  <a href="https://x.com/jgarcelan"><img src="https://img.shields.io/badge/X-0b0d10?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:jorgegarcelan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  Notes on AI, data, design and the things I learn while building.
+  <br><br>
+  <a href="https://thecorporatelayer.substack.com/"><b>Read The Corporate Layer →</b></a>
+  <br><br>
+  <a href="https://thecorporatelayer.substack.com/p/go-karting">Racing by data</a> ·
+  <a href="https://thecorporatelayer.substack.com/p/how-i-became-a-magician-on-new-years">How I became a magician on New Year's</a>
 </p>
 
+<a id="research"></a>
 <p align="center">
-  <img src="https://img.shields.io/badge/📍-Madrid,%20Spain-1F7FF5?style=flat-square&labelColor=ffffff&color=6b7280" alt="Madrid" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/3%2B%20years%20in%20AI-1F7FF5?style=flat-square&labelColor=f4f5f6&color=1F7FF5" alt="3+ years in AI" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/5%20published%20papers-7C3AED?style=flat-square&labelColor=f4f5f6&color=7C3AED" alt="5 papers" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/UC3M%20·%20Georgia%20Tech%20·%20AWS-232F3E?style=flat-square&labelColor=f4f5f6&color=232F3E" alt="Institutions" />
+  <img src="./assets/section-banners/research.png" width="100%" alt="research">
 </p>
 
-<br/>
+Five publications across NLP, gender bias, policy AI and acoustic scene classification.
 
-## 👋 About me
+<details>
+<summary><b>Open the papers folder</b></summary>
 
-I've been fascinated by **AI & tech** since I was little. My path took me from a **Data Science & Engineering** degree at UC3M, to an exchange year at **Georgia Tech**, to research labs and **AWS** — always chasing problems where AI can genuinely help.
+- **AVI 2026**: [An AI Tool for Gender Bias Analysis in News Publications](https://dl.acm.org/doi/10.1145/3811427.3811473)
+- **V Congreso 2025**: [Análisis de la representación de las mujeres y los sesgos de género en la cobertura mediática de la IA](https://researchportal.uc3m.es/display/act580978)
+- **ACM womENcourage 2025**: [Analyzing Women's Representation and Gender Bias in AI Media Coverage](https://womencourage.acm.org/2025/wp-content/uploads/2025/12/Analyzing-Womens-Representation-and-Gender-Bias-in-AI-Media-Coverage.pdf)
+- **Interspeech 2025**: [Beyond Conventional Metrics: Using Entropic Triangles to Explain Balancing Methods in Acoustic Scene Classification](https://www.isca-archive.org/interspeech_2025/monteroramirez25_interspeech.html)
+- **AAAI 2023**: [Generative AI and Discovery of Preferences for Single-Use Plastics Regulations](https://ojs.aaai.org/index.php/AAAI-SS/article/view/27651)
 
-Today I focus on **responsible, real-world AI**: models that ship, systems that scale, and a startup that helps students find their place in the world. Off the clock you'll find me go-karting 🏎️, gaming, travelling, or dreaming up the next thing to build.
-
-> *I turn messy, real-world research into AI people trust — models that ship, systems that scale, and a startup that helps students find their place in the world.*
-
-<br/>
-
-## 🚀 What I'm building now
-
-| | | |
-|:--|:--|:--|
-| 🌍 **Co-founder** | [`Uniwords`](https://www.uniwordstudents.com) | A community-powered social platform for student mobility |
-| 🧩 **AI Solutions Architect** | `Multiverse Computing` | Technical proposals & demos for quantum-inspired AI |
-| 🔬 **Graduate AI Researcher** | `UC3M` | Multi-agent NLP pipelines to detect & quantify gender bias in media |
-
-<br/>
-
-## 🧰 My toolbox
-
-**🧠 ML & Data**
-
-![Python](https://img.shields.io/badge/Python-1F7FF5?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-1F7FF5?style=flat&logo=pytorch&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-1F7FF5?style=flat&logo=huggingface&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-1F7FF5?style=flat&logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-1F7FF5?style=flat&logo=postgresql&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-1F7FF5?style=flat&logo=googlebigquery&logoColor=white)
-![R](https://img.shields.io/badge/R-1F7FF5?style=flat&logo=r&logoColor=white)
-
-**☁️ Cloud & Infra**
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonwebservices&logoColor=white)
-![Bedrock](https://img.shields.io/badge/Bedrock-FF9900?style=flat&logo=amazonaws&logoColor=white)
-![SageMaker](https://img.shields.io/badge/SageMaker-FF9900?style=flat&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-FF9900?style=flat&logo=docker&logoColor=white)
-
-**🚀 Product & Ship**
-
-![Next.js](https://img.shields.io/badge/Next.js-7C3AED?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-7C3AED?style=flat&logo=typescript&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-7C3AED?style=flat&logo=vercel&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-7C3AED?style=flat&logo=supabase&logoColor=white)
-
-**🤖 AI Assistants**
-
-![Cursor](https://img.shields.io/badge/Cursor-DF1A69?style=flat&logo=cursor&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-DF1A69?style=flat&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-DF1A69?style=flat&logo=openai&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-DF1A69?style=flat&logo=openai&logoColor=white)
-
-<br/>
-
-## 📄 Selected research
-
-Working at the intersection of **NLP, gender bias & policy AI** — 5 peer-reviewed publications.
-
-- **An AI Tool for Gender Bias Analysis in News Publications** · ![AVI](https://img.shields.io/badge/AVI-2026-1F7FF5?style=flat-square) — [`paper`](https://dl.acm.org/doi/10.1145/3811427.3811473)
-- **Beyond Conventional Metrics: Entropic Triangles to Explain Balancing Methods in Acoustic Scene Classification** · ![Interspeech](https://img.shields.io/badge/Interspeech-2025-1F7FF5?style=flat-square) — [`paper`](https://www.isca-archive.org/interspeech_2025/monteroramirez25_interspeech.html)
-- **Analyzing Women's Representation & Gender Bias in AI Media Coverage** · ![womENcourage](https://img.shields.io/badge/womENcourage-2025-1F7FF5?style=flat-square) — [`paper`](https://womencourage.acm.org/2025/wp-content/uploads/2025/12/Analyzing-Womens-Representation-and-Gender-Bias-in-AI-Media-Coverage.pdf)
-- **Generative AI & Discovery of Preferences for Single-Use Plastics Regulations** · ![AAAI](https://img.shields.io/badge/AAAI-2023-1F7FF5?style=flat-square) — [`paper`](https://ojs.aaai.org/index.php/AAAI-SS/article/view/27651)
-
-<br/>
-
-## ✍️ I write, too
-
-I run **[The Corporate Layer](https://thecorporatelayer.substack.com/)** — a newsletter about building experience before you have it: conferences, internships, and side projects turned into real skills.
-
-- 🏎️ [Why I Treated My Weekend Go-Karting Like a Data Engineering Project](https://thecorporatelayer.substack.com/p/go-karting)
-- 📚 [Why I "Migrated" My Memories from the Cloud to On-Premises](https://thecorporatelayer.substack.com/p/why-i-migrated-my-memories)
-- 🪄 [How I Became a Magician on New Year's Eve](https://thecorporatelayer.substack.com/p/how-i-became-a-magician-on-new-years)
-
-<br/>
-
-## 📊 GitHub stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=jorgegarcelan&hide_border=true&ring=1F7FF5&fire=FF9900&currStreakLabel=1F7FF5&background=00000000&stroke=6b7280&sideNums=1F7FF5&sideLabels=6b7280&dates=cfd4da" alt="streak" />
-</div>
-
-<br/>
-
-## 📬 Let's connect
+</details>
 
 <p align="center">
-  Building something at the intersection of <strong>AI, cloud & product</strong>? I'd love to hear about it.
+  <img src="./assets/section-banners/toolbox.png" width="100%" alt="toolbox">
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jgarcelan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://jorgegarcelan.com"><img src="https://img.shields.io/badge/Portfolio-1F7FF5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:jorgegarcelan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+### 🧠 ML &amp; Data
+
+<p>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-2563EB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"></a>
+  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2563EB?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch"></a>
+  <a href="https://huggingface.co/docs/transformers/"><img src="https://img.shields.io/badge/Transformers-2563EB?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="Transformers"></a>
+  <a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/Pandas-2563EB?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas"></a>
+  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="SQL"></a>
+  <a href="https://cloud.google.com/bigquery"><img src="https://img.shields.io/badge/BigQuery-2563EB?style=flat-square&amp;logo=googlebigquery&amp;logoColor=white" alt="BigQuery"></a>
+  <a href="https://www.r-project.org/"><img src="https://img.shields.io/badge/R-2563EB?style=flat-square&amp;logo=r&amp;logoColor=white" alt="R"></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jorgegarcelan&label=Profile%20views&color=1F7FF5&style=flat" alt="profile views" />
+### ☁️ Cloud &amp; Infra
+
+<p>
+  <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-F59E0B?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS"></a>
+  <a href="https://aws.amazon.com/bedrock/"><img src="https://img.shields.io/badge/Bedrock-F59E0B?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=white" alt="Amazon Bedrock"></a>
+  <a href="https://aws.amazon.com/sagemaker/"><img src="https://img.shields.io/badge/SageMaker-F59E0B?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=white" alt="Amazon SageMaker"></a>
+  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-F59E0B?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker"></a>
 </p>
 
+### 🚀 Product &amp; Ship
+
+<p>
+  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-7C3AED?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-7C3AED?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"></a>
+  <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel-7C3AED?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel"></a>
+  <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-7C3AED?style=flat-square&amp;logo=supabase&amp;logoColor=white" alt="Supabase"></a>
+</p>
+
+### 🤖 AI Assistants
+
+<p>
+  <a href="https://www.cursor.com/"><img src="https://img.shields.io/badge/Cursor-DB2777?style=flat-square&amp;logo=cursor&amp;logoColor=white" alt="Cursor"></a>
+  <a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-DB2777?style=flat-square&amp;logo=anthropic&amp;logoColor=white" alt="Claude"></a>
+  <a href="https://openai.com/"><img src="https://img.shields.io/badge/OpenAI-DB2777?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI"></a>
+  <a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/Codex-DB2777?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="Codex"></a>
+</p>
+
+<br>
+
+<details>
+<summary><sub>⌥ one more thing…</sub></summary>
+
+### I'm also a magician.
+
+[See the trick →](https://thecorporatelayer.substack.com/p/how-i-became-a-magician-on-new-years)
+
+</details>
+
+<br>
+
 <p align="center">
-  <img src="assets/banner_footer.png" alt="" width="100%" />
+  Madrid
+  <br><br>
+  <a href="https://jorgegarcelan.com">portfolio</a> ·
+  <a href="./assets/Jorge-Garcelan-CV.pdf">CV</a> ·
+  <a href="https://www.linkedin.com/in/jgarcelan/">linkedin</a> ·
+  <a href="https://github.com/jorgegarcelan">github</a> ·
+  <a href="mailto:jorgegarcelan@gmail.com">email</a>
 </p>

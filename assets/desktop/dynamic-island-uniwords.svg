@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48">
+  <defs>
+    <linearGradient id="island-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111314"/>
+      <stop offset="1" stop-color="#090b0c"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="48" fill="url(#island-fill)"/>
+  <text x="12" y="32" fill="#ffffff" font-family="SF Pro Display, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700">Uniwords</text>
+</svg>

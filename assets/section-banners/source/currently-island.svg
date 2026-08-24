@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="48" viewBox="0 0 490 48">
+  <defs>
+    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111314"/>
+      <stop offset="1" stop-color="#090b0c"/>
+    </linearGradient>
+  </defs>
+  <rect width="490" height="48" fill="url(#fill)"/>
+  <text x="12" y="32" fill="#fff" font-family="SF Pro Display, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700">Currently</text>
+  <line x1="329" y1="8" x2="329" y2="40" stroke="#35383a" stroke-width="2"/>
+  <circle cx="352" cy="24" r="7" fill="#71dda0"/>
+  <text x="370" y="31" fill="#b8bcc0" font-family="SF Pro Display, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="600">Building now</text>
+</svg>
