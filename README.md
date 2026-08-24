@@ -2,20 +2,18 @@
 <img align="top" src="./assets/desktop/readme-slices/menu.png" width="100%" alt="Jorge OS menu bar"><br><a href="https://github.com/jorgegarcelan/open2work"><img align="top" src="./assets/desktop/readme-slices/app-open2work.png" width="17.087912%" alt="Open2Work"></a><a href="https://github.com/jorgegarcelan/maia-uc3m-wiki"><img align="top" src="./assets/desktop/readme-slices/app-maia.png" width="16.428571%" alt="MAIA Wiki"></a><a href="https://www.uniwordstudents.com/es"><img align="top" src="./assets/desktop/readme-slices/app-uniwords.png" width="16.483516%" alt="Uniwords"></a><a href="https://thecorporatelayer.substack.com/p/go-karting"><img align="top" src="./assets/desktop/readme-slices/app-racing.png" width="16.483516%" alt="Racing by data"></a><a href="https://github.com/jorgegarcelan/bloop"><img align="top" src="./assets/desktop/readme-slices/app-bloop.png" width="16.483516%" alt="Bloop"></a><a href="https://github.com/jorgegarcelan/US-Elections"><img align="top" src="./assets/desktop/readme-slices/app-elections.png" width="17.032967%" alt="Elecciones EEUU"></a><br><a href="https://thecorporatelayer.substack.com/"><img align="top" src="./assets/desktop/readme-slices/folder-writing.png" width="12.362637%" alt="Writing"></a><a href="https://jorgegarcelan.com#talks"><img align="top" src="./assets/desktop/readme-slices/folder-talks.png" width="12.362637%" alt="Talks"></a><a href="https://jorgegarcelan.com"><img align="top" src="./assets/desktop/readme-slices/about-top.png" width="49.450549%" alt="About Jorge Garcelán"></a><a href="https://www.uniwordstudents.com/es"><img align="top" src="./assets/desktop/readme-slices/widget-top.png" width="25.824176%" alt="Currently building Uniwords"></a><br><a href="#research"><img align="top" src="./assets/desktop/readme-slices/folder-papers.png" width="12.362637%" alt="Papers"></a><a href="https://jorgegarcelan.com#content"><img align="top" src="./assets/desktop/readme-slices/folder-content.png" width="12.362637%" alt="Content"></a><a href="https://jorgegarcelan.com"><img align="top" src="./assets/desktop/readme-slices/about-lower-left.png" width="13.736264%" alt="Portfolio"></a><a href="https://jorgegarcelan.com"><img align="top" src="./assets/desktop/readme-slices/about-portfolio.png" width="8.571429%" alt="Open portfolio"></a><a href="./assets/Jorge-Garcelan-CV.pdf"><img align="top" src="./assets/desktop/readme-slices/about-cv.png" width="9.010989%" alt="Download CV"></a><a href="https://jorgegarcelan.com"><img align="top" src="./assets/desktop/readme-slices/about-lower-right.png" width="18.131868%" alt="About Jorge Garcelán"></a><a href="https://www.uniwordstudents.com/es"><img align="top" src="./assets/desktop/readme-slices/widget-bottom.png" width="25.824176%" alt="Open Uniwords"></a><br><img align="top" src="./assets/desktop/readme-slices/dock-left.png" width="28.571429%" alt=""><a href="https://jorgegarcelan.com"><img align="top" src="./assets/desktop/readme-slices/dock-portfolio.png" width="8.626374%" alt="Portfolio"></a><a href="https://github.com/jorgegarcelan"><img align="top" src="./assets/desktop/readme-slices/dock-github.png" width="8.626374%" alt="GitHub"></a><a href="./assets/Jorge-Garcelan-CV.pdf"><img align="top" src="./assets/desktop/readme-slices/dock-cv.png" width="8.571429%" alt="CV"></a><a href="https://www.linkedin.com/in/jgarcelan/"><img align="top" src="./assets/desktop/readme-slices/dock-linkedin.png" width="8.626374%" alt="LinkedIn"></a><a href="mailto:jorgegarcelan@gmail.com"><img align="top" src="./assets/desktop/readme-slices/dock-email.png" width="8.681319%" alt="Email"></a><img align="top" src="./assets/desktop/readme-slices/dock-right.png" width="28.296703%" alt="">
 </div>
 
-<p align="center"><sub>click an app to explore · folders and dock work too</sub></p>
+<p align="center"><sub>⌘ Every app, folder and Dock icon above is clickable.</sub></p>
+
+<h3 align="center">AI Engineer · Researcher · Product Builder</h3>
+
+<p align="center"><i>always curious · usually building something</i></p>
 
 <p align="center">
-  <b>AI Engineer · researcher · product builder</b>
-  <br>
-  always curious · usually building something
-</p>
-
-<p align="center">
-  <a href="https://jorgegarcelan.com"><b>portfolio</b></a> ·
-  <a href="./assets/Jorge-Garcelan-CV.pdf">CV</a> ·
-  <a href="https://www.linkedin.com/in/jgarcelan/">linkedin</a> ·
-  <a href="https://thecorporatelayer.substack.com/">writing</a> ·
-  <a href="mailto:jorgegarcelan@gmail.com">email</a>
+  <a href="https://jorgegarcelan.com"><img src="https://img.shields.io/badge/Portfolio-0A84FF?style=flat&amp;logo=safari&amp;logoColor=white" alt="Portfolio"></a>
+  <a href="./assets/Jorge-Garcelan-CV.pdf"><img src="https://img.shields.io/badge/CV-48484A?style=flat&amp;logo=adobeacrobatreader&amp;logoColor=white" alt="CV"></a>
+  <a href="https://www.linkedin.com/in/jgarcelan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://thecorporatelayer.substack.com/"><img src="https://img.shields.io/badge/Writing-FF6719?style=flat&amp;logo=substack&amp;logoColor=white" alt="Writing"></a>
+  <a href="mailto:jorgegarcelan@gmail.com"><img src="https://img.shields.io/badge/Email-48484A?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
 
 <br>
