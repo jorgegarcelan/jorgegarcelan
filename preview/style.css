@@ -399,7 +399,7 @@ body {
 .app-uniwords .app-icon { background: linear-gradient(145deg, #d71970, #ff4653); }
 .app-racing .app-icon { background: linear-gradient(145deg, #fffdfb, #ffe6d4); }
 .app-bloop .app-icon { background: linear-gradient(145deg, #4352ff, #1d2bea); }
-.app-elections .app-icon { background: #071a57; }
+.app-elections .app-icon { background: #f2efe8; }
 
 .app-ladder .project-logo { width: 45px; height: 45px; animation-delay: -0.4s; }
 .app-maia .project-logo { width: 46px; height: 38px; animation-delay: -1.4s; }
@@ -418,9 +418,10 @@ body {
 }
 .app-bloop .project-logo { width: 44px; height: 44px; animation-delay: -1.8s; }
 .app-elections .project-logo {
-  width: 52px;
-  height: 42px;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
   filter: none;
   animation: none;
 }
