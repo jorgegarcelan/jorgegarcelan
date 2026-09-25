@@ -394,14 +394,14 @@ body {
   animation: float 4s ease-in-out infinite;
 }
 
-.app-ladder .app-icon { background: linear-gradient(145deg, #ffffff, #eee9ff); }
+.app-jevsolinera .app-icon { background: linear-gradient(145deg, #fffdf6, #f3e9d2); }
 .app-maia .app-icon { background: linear-gradient(145deg, #ffffff, #ececff); }
 .app-uniwords .app-icon { background: linear-gradient(145deg, #d71970, #ff4653); }
 .app-racing .app-icon { background: linear-gradient(145deg, #fffdfb, #ffe6d4); }
 .app-bloop .app-icon { background: linear-gradient(145deg, #4352ff, #1d2bea); }
 .app-elections .app-icon { background: #f2efe8; }
 
-.app-ladder .project-logo { width: 45px; height: 45px; animation-delay: -0.4s; }
+.app-jevsolinera .project-logo { width: 44px; height: 44px; animation-delay: -0.4s; }
 .app-maia .project-logo { width: 46px; height: 38px; animation-delay: -1.4s; }
 .app-uniwords .project-logo {
   width: 56px;
