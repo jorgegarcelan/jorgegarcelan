@@ -1,4 +1,4 @@
-/* Sheet captured by build.py: project windows, post covers and the toolbox. */
+/* Sheet captured by build.py: project windows, post covers, papers and the toolbox. */
 .sheet {
   width: 910px;
   display: grid;
@@ -8,6 +8,8 @@
 .sheet > div { display: grid; }
 .projects { grid-template-columns: repeat(2, 450px); gap: 10px; }
 .posts { grid-template-columns: repeat(3, 290px); gap: 20px; }
+
+.papers { grid-template-columns: repeat(4, 216px); gap: 10px; }
 
 .scene {
   position: relative;
@@ -21,6 +23,7 @@
 
 .projects .scene { height: 270px; }
 .posts .scene { height: 176px; }
+.papers .scene { height: 144px; }
 
 .app-window {
   position: absolute;
@@ -58,6 +61,26 @@
 
 /* The covers have a thin transparent edge. */
 .posts .app-window > img { transform: scale(1.06); }
+
+/* Each paper is a constellation, as in the research sky of jorgegarcelan.com. */
+.papers .scene::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(3, 72, 178, 0.5), rgba(10, 104, 214, 0.34));
+}
+.night .papers .scene::after { background: none; }
+
+.constellation {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  overflow: visible;
+  fill: #ffffff;
+  filter: drop-shadow(0 0 5px rgba(190, 225, 255, 0.75));
+}
+.constellation path { fill: none; stroke: rgba(255, 255, 255, 0.72); stroke-width: 1.8; stroke-linecap: round; }
+.constellation .halo { fill: rgba(255, 255, 255, 0.24); }
 
 .toolbox {
   height: 196px;

@@ -5,7 +5,7 @@
 
 - preview/index.html is the desktop. It is captured with Chrome and cut into one
   image per link, and the block between the desktop markers in README.md is rewritten.
-- preview/cards.html holds the project windows, the post covers and the toolbox.
+- preview/cards.html holds the project windows, post covers, papers and toolbox.
 - preview/readme.html is a local copy of the README to look at before pushing.
 
 Needs a connection for the tool logos and the post covers.
@@ -63,7 +63,7 @@ ROWS = [
         (452, "about-portfolio", PORTFOLIO, "Portfolio"),
         (536, "about-cv", CV, "Download CV"),
         (680, "about-right", PORTFOLIO, "Jorge Garcelán"),
-        (WIDTH, "widget-papers-top", "#research", "5 papers"),
+        (WIDTH, "widget-papers-top", "#research", "6 papers"),
     ]),
     (HEIGHT, [
         (298, "dock-left", None, ""),
@@ -73,7 +73,7 @@ ROWS = [
         (553, "dock-linkedin", "https://www.linkedin.com/in/jgarcelan/", "LinkedIn"),
         (618, "dock-email", f"{PORTFOLIO}#contact", "Contact"),
         (680, "dock-right", None, ""),
-        (WIDTH, "widget-papers-bottom", "#research", "5 papers"),
+        (WIDTH, "widget-papers-bottom", "#research", "6 papers"),
     ]),
 ]
 
@@ -89,9 +89,15 @@ CARDS = {
     "post-venice": (0, 840, 290, 176),
     "post-karting": (310, 840, 290, 176),
     "post-bookshelf": (620, 840, 290, 176),
-    "toolbox": (0, 1026, 910, 196),
+    "paper-iberspeech": (0, 1026, 216, 144),
+    "paper-avi": (226, 1026, 216, 144),
+    "paper-womencourage": (452, 1026, 216, 144),
+    "paper-congreso": (678, 1026, 216, 144),
+    "paper-interspeech": (0, 1180, 216, 144),
+    "paper-aaai": (226, 1180, 216, 144),
+    "toolbox": (0, 1334, 910, 196),
 }
-CARDS_HEIGHT = 1222
+CARDS_HEIGHT = 1530
 
 
 def capture(job):
