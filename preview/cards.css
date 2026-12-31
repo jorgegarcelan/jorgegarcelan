@@ -1,0 +1,109 @@
+/* Sheet captured by build.py: project windows, post covers and the toolbox. */
+.sheet {
+  width: 910px;
+  display: grid;
+  gap: 10px;
+}
+
+.sheet > div { display: grid; }
+.projects { grid-template-columns: repeat(2, 450px); gap: 10px; }
+.posts { grid-template-columns: repeat(3, 290px); gap: 20px; }
+
+.scene {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 12px;
+}
+
+.scene .wallpaper { transform: scale(1.9); }
+.toolbox .wallpaper { transform: none; }
+
+.projects .scene { height: 270px; }
+.posts .scene { height: 176px; }
+
+.app-window {
+  position: absolute;
+  z-index: 2;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-bottom: 0;
+  border-radius: 10px 10px 0 0;
+  box-shadow: 0 16px 34px rgba(13, 45, 82, 0.34);
+}
+
+.projects .app-window { inset: 28px 30px 0; }
+.posts .app-window { inset: 20px 20px 0; }
+
+.app-window header {
+  position: relative;
+  z-index: 1;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  color: #223248;
+  background: #eef4f9;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.posts .app-window header { height: 17px; }
+.posts .traffic-lights { left: 8px; gap: 4px; }
+.posts .traffic-lights i { width: 7px; height: 7px; }
+
+.app-window > img {
+  width: 100%;
+  display: block;
+}
+
+/* The covers have a thin transparent edge. */
+.posts .app-window > img { transform: scale(1.06); }
+
+.toolbox {
+  height: 196px;
+  border-radius: 16px;
+}
+
+.toolbox ul {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  row-gap: 18px;
+  margin: 0;
+  padding: 26px 18px;
+  list-style: none;
+}
+
+.toolbox li {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.1;
+  text-shadow: 0 1px 2px rgba(4, 19, 35, 0.95), 0 0 5px rgba(4, 19, 35, 0.78);
+}
+
+.toolbox li span {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 22px;
+  corner-shape: squircle;
+  background: linear-gradient(180deg, #ffffff, #e9f0f8);
+  box-shadow: 0 8px 16px rgba(10, 44, 86, 0.28), inset 0 1px 1px #ffffff, inset 0 -1px 1px rgba(0, 0, 0, 0.08);
+}
+
+.toolbox li img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.night .app-window { border-color: rgba(255, 255, 255, 0.22); box-shadow: 0 16px 34px rgba(2, 5, 22, 0.6); }
+.night .app-window header { color: #dfe7fa; background: #232a4b; }
+.night .toolbox li span { background: linear-gradient(180deg, #f4f7fd, #d9e1ef); box-shadow: 0 8px 18px rgba(2, 5, 22, 0.5); }
+.export .preview:has(.sheet) { padding: 0; }
